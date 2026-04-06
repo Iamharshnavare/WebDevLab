@@ -1,0 +1,81 @@
+body {
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    min-height: 100vh;
+    background: #111827;
+    padding-top: 20px;
+}
+
+.sidebar h4 {
+    color: white;
+}
+
+.sidebar a {
+    color: #9ca3af;
+    display: block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 5px 10px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    color: white;
+}
+
+/* Cards */
+.stat-card {
+    border-radius: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Card Colors */
+.card-students {
+    background: linear-gradient(135deg, #3b82f6, #6366f1);
+}
+
+.card-subjects {
+    background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.card-exams {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.card-revenue {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+/* Table */
+.table-card {
+    border-radius: 15px;
+}
+
+.table thead {
+    background-color: #f1f5f9;
+}
+
+/* Badges */
+.badge-success {
+    background: #10b981;
+}
+
+.badge-warning {
+    background: #f59e0b;
+}
+
+.badge-danger {
+    background: #ef4444;
+}

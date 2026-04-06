@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exam Admin Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            height: 100vh;
+            background: linear-gradient(135deg, #111827, #1f2937);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .login-card {
+            width: 400px;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 40px;
+            color: white;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(15px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        .form-control {
+            background: rgba(255,255,255,0.15);
+            border: none;
+            color: white;
+        }
+
+        .form-control::placeholder {
+            color: #d1d5db;
+        }
+
+        .form-control:focus {
+            background: rgba(255,255,255,0.25);
+            color: white;
+            box-shadow: none;
+        }
+
+        .btn-login {
+            background: linear-gradient(90deg, #3b82f6, #6366f1);
+            border: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .btn-login:hover {
+            transform: scale(1.05);
+        }
+
+        .extra-links a {
+            color: #9ca3af;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .extra-links a:hover {
+            color: white;
+        }
+    </style>
+</head>
+<script>
+document.querySelector("form").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const username = document.querySelector("input[type='text']").value;
+    const password = document.querySelector("input[type='password']").value;
+
+    if(username === "admin" && password === "1234"){
+        localStorage.setItem("loggedIn", "true");
+        window.location.href = "index.html";
+    } else {
+        alert("Invalid credentials");
+    }
+});
+</script>
+<body>
+
+<div class="login-card">
+    <h3 class="text-center mb-4">
+        <i class="bi bi-shield-lock"></i> Exam Admin Login
+    </h3>
+
+    <form>
+        <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Username" required>
+        </div>
+
+        <div class="mb-3">
+            <input type="password" class="form-control" placeholder="Password" required>
+        </div>
+
+        <div class="mb-3 form-check text-start">
+            <input type="checkbox" class="form-check-input">
+            <label class="form-check-label">Remember me</label>
+        </div>
+
+        <button type="submit" class="btn btn-login w-100 text-white">
+            Login
+        </button>
+
+        <div class="extra-links text-center mt-3">
+            <a href="#">Forgot Password?</a>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
